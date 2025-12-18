@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.map-container {
+  flex: 1;
+  overflow: auto;
+  border: 1px solid #ccc;
+}
+
+.sidebar {
+  padding: 12px;
+  border-top: 1px solid #ccc;
+}
+
+.seat:focus-visible {
+  outline: 3px solid orange;
+}
